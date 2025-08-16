@@ -1,0 +1,58 @@
+PS C:\Users\4423s\OneDrive\デスクトップ\git_tutorial> cd C:\Users\4423s\OneDrive\デスクトップ
+PS C:\Users\4423s\OneDrive\デスクトップ> mkdir git_challenge
+
+
+    ディレクトリ: C:\Users\4423s\OneDrive\デスクトップ
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        2025/08/16     22:13                git_challenge
+
+
+PS C:\Users\4423s\OneDrive\デスクトップ> cd git_challenge
+PS C:\Users\4423s\OneDrive\デスクトップ\git_challenge> git init
+Initialized empty Git repository in C:/Users/4423s/OneDrive/デスクトップ/git_challenge/.git/
+PS C:\Users\4423s\OneDrive\デスクトップ\git_challenge> git add hello_world.txt
+PS C:\Users\4423s\OneDrive\デスクトップ\git_challenge> git commit -m "hello_world.txt に Hello, world! を追記"
+[main (root-commit) 1b2ecfb] hello_world.txt に Hello, world! を追記
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+PS C:\Users\4423s\OneDrive\デスクトップ\git_challenge> git status
+On branch main
+nothing to commit, working tree clean
+PS C:\Users\4423s\OneDrive\デスクトップ\git_challenge> git commit -m "hello_world.txt にこんにちは、世界！を追記"
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   hello_world.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\4423s\OneDrive\デスクトップ\git_challenge> git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   hello_world.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\4423s\OneDrive\デスクトップ\git_challenge> git commit -m "hello_world.txt にこんにちは、世界！を追記"
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   hello_world.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+PS C:\Users\4423s\OneDrive\デスクトップ\git_challenge> git add hello_world.txt
+PS C:\Users\4423s\OneDrive\デスクトップ\git_challenge> git commit -m "hello_world.txt にこんにちは、世界！を追記"
+[main 09b6b75] hello_world.txt にこんにちは、世界！を追記
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+PS C:\Users\4423s\OneDrive\デスクトップ\git_challenge> git status
+On branch main
+nothing to commit, working tree clean
+PS C:\Users\4423s\OneDrive\デスクトップ\git_challenge> git diff C:\Users\4423s\OneDrive\デスクトップ\git_challenge
+PS C:\Users\4423s\OneDrive\デスクトップ\git_challenge> git log --oneline
+09b6b75 (HEAD -> main) hello_world.txt にこんにちは、世界！を追記
+1b2ecfb hello_world.txt に Hello, world! を追記
